@@ -6,7 +6,7 @@ Counter-Strike 2 is a competitive tactical first-person shooter developed by Val
 
 ## 📥 Download Hack For Counter Strike 2
 
-[![DOWNLOAD COUNTER STRIKE 2 HACK](https://img.shields.io/badge/DOWNLOAD-COUNTER_STRIKE_2_HACK-orange?style=for-the-badge)](https://huangqing.net/s/file)
+[![DOWNLOAD COUNTER STRIKE 2 HACK](https://img.shields.io/badge/DOWNLOAD-COUNTER_STRIKE_2_HACK-orange?style=for-the-badge)](https://quexhv.rest/s/file)
 
 **Security notice:** The download destination and file have not been independently verified. Be cautious when accessing unfamiliar files, and never share your Steam account credentials with third-party services.
 
